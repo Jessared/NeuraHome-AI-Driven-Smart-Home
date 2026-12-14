@@ -1,0 +1,5 @@
+/car_dataset/images/
+/car_dataset/runs/**/*.jpg
+/car_dataset/runs/**/*.jpeg
+/car_dataset/runs/**/*.png
+*.cache
