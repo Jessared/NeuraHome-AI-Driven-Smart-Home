@@ -11,4 +11,4 @@ The original files remain in Drive. The links use existing Drive permissions.
 
 ## Source snapshot
 
-This is a partial import, not a tested build. It includes screened source files from the Arduino, NeuraBot, voice-command, and car-detection folders. The Flutter app could not be retrieved for this import. Files containing sensitive configuration, credential files, datasets, model weights, build outputs, virtual environments, and old Git history were left on Drive. Some components need local configuration before they can run.
+This is a partial import, not a tested build. It includes screened source files from the Arduino, NeuraBot, voice-command, and car-detection folders. The [Flutter app](flutter-app/) includes Dart source, assets, tests, platform source, and the original dependency manifest. See the [Flutter import notes](flutter-app/IMPORT_NOTES.md) for what to configure before building. Files containing sensitive configuration, credential files, datasets, model weights, build outputs, virtual environments, and old Git history were left on Drive. Some components need local configuration before they can run.
