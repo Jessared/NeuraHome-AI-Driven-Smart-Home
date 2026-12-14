@@ -1,4 +1,4 @@
-# NeuraHome
+# NeuraHome: AI-Driven Smart Home
 
 NeuraHome is a smart-home prototype developed as an Integrated Design Project (IDP). A Flutter app and Firebase connect the user interface to Arduino-based hardware. The project also includes NeuraBot smart replies, voice commands, and a webcam-based car detector.
 
