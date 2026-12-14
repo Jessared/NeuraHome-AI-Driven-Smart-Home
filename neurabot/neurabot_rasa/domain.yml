@@ -1,0 +1,169 @@
+version: "3.1"
+
+nlu:
+
+# Lights
+- intent: light_on
+  examples: |
+    - turn on the light
+    - switch on the lights
+    - I want the lights on
+    - can you light up the room?
+    - enable the light
+    - lights on
+    - illuminate the room
+    - activate the light
+    - make it bright
+    - brighten the room
+    - it's dark, turn on the light
+    - start the lighting
+
+- intent: light_off
+  examples: |
+    - turn off the light
+    - switch off the lights
+    - I want the lights off
+    - can you turn the light off?
+    - disable the light
+    - shut the lights
+    - darken the room
+    - lights out
+    - stop the lighting
+    - it's too bright, turn off the light
+    - kill the lights
+    - cut the lights
+
+# Gate
+- intent: open_gate
+  examples: |
+    - open the gate
+    - unlock the gate
+    - can you open the gate?
+    - I want the gate open
+    - gate open now
+    - allow gate entry
+    - access the gate
+    - enable the gate
+    - move the gate
+    - release the gate
+    - slide the gate open
+
+- intent: close_gate
+  examples: |
+    - close the gate
+    - shut the gate
+    - can you close the gate?
+    - I want the gate closed
+    - block the gate
+    - gate shut now
+    - disallow entry
+    - retract the gate
+    - secure the gate
+    - slide the gate closed
+    - lock the gate entry
+
+# Lock
+- intent: lock_on
+  examples: |
+    - lock the door
+    - engage the lock
+    - enable door lock
+    - activate lock
+    - I want the door locked
+    - can you lock it?
+    - start the locking
+    - apply the lock
+    - lock it now
+    - secure the door
+
+- intent: lock_off
+  examples: |
+    - unlock the door
+    - disengage the lock
+    - disable door lock
+    - deactivate lock
+    - I want the door unlocked
+    - can you unlock it?
+    - open the lock
+    - remove the lock
+    - unsecure the door
+    - unlock it now
+
+# Status
+- intent: get_status
+  examples: |
+    - what's the system status?
+    - how is everything?
+    - status report
+    - give me an update
+    - show me the system
+    - check device states
+    - are the lights on?
+    - is the gate open?
+    - is the door locked?
+    - system status please
+
+# All On/Off
+- intent: all_on
+  examples: |
+    - turn everything on
+    - switch on all devices
+    - enable all
+    - activate all devices
+    - start all systems
+    - lights and devices on
+    - power everything up
+
+- intent: all_off
+  examples: |
+    - turn everything off
+    - switch off all devices
+    - disable all
+    - shut down all systems
+    - lights and devices off
+    - power everything down
+    - stop all devices
+
+# Logs
+- intent: log_on
+  examples: |
+    - enable security logging
+    - start the logs
+    - begin security log
+    - turn on logs
+    - I want to track everything
+    - monitor all events
+    - keep a log of the system
+    - activate event logging
+
+- intent: log_off
+  examples: |
+    - disable security logging
+    - stop the logs
+    - end security log
+    - turn off logs
+    - I want to stop tracking
+    - stop monitoring
+    - deactivate event logging
+    - stop keeping logs
+
+actions:
+  - action_turn_on_light
+  - action_turn_off_light
+  - action_open_garage
+  - action_close_garage
+  - action_lock_door
+  - action_unlock_door
+  - action_get_status
+
+responses:
+  utter_unknown_command:
+    - text: "Sorry, I didn't understand that command."
+  utter_happy:
+    - text: "Great to hear!"
+  utter_cheer_up:
+    - text: "Cheer up! Everything is under control!"
+  utter_did_that_help:
+    - text: "Did that solve your problem?"
+  utter_iamabot:
+    - text: "I am your NeuraBot, powered by AI."
